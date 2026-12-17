@@ -1,12 +1,7 @@
 {
   "source": "https://github.com/users/samuelguedesss/contributions",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "days": [
-    {
-      "date": "2025-12-17",
-      "level": 0,
-      "count": 0
-    },
     {
       "date": "2025-12-18",
       "level": 0,
@@ -1549,7 +1544,7 @@
     },
     {
       "date": "2026-10-22",
-      "level": 3,
+      "level": 2,
       "count": 9
     },
     {
@@ -1689,7 +1684,7 @@
     },
     {
       "date": "2026-11-19",
-      "level": 4,
+      "level": 3,
       "count": 14
     },
     {
@@ -1719,7 +1714,7 @@
     },
     {
       "date": "2026-11-25",
-      "level": 3,
+      "level": 2,
       "count": 9
     },
     {
@@ -1754,7 +1749,7 @@
     },
     {
       "date": "2026-12-02",
-      "level": 4,
+      "level": 3,
       "count": 13
     },
     {
@@ -1824,6 +1819,11 @@
     },
     {
       "date": "2026-12-16",
+      "level": 4,
+      "count": 19
+    },
+    {
+      "date": "2026-12-17",
       "level": 3,
       "count": 10
     }
